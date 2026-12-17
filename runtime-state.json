@@ -1,0 +1,13 @@
+{
+  "processedRequests": {
+    "chk-R1-1.0.0": true,
+    "chk-R2-1.0.0": true,
+    "chk-R3-1.0.0": true,
+    "chk-R4-1.0.0": true,
+    "chk-R5-1.0.0": true
+  },
+  "processedEvents": {},
+  "moneyKeys": {},
+  "pendingApprovals": {},
+  "ticketPolicies": {}
+}
